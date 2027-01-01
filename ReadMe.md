@@ -1,20 +1,255 @@
-# 💫 About Me:
-# About Me — anomalyxis 🐕👑<br><br>Welcome to my GitHub! 🚀<br><br>I’m a builder, developer, and Web3 enthusiast creating projects across blockchain, AI, and decentralized technology.<br><br>🌐 Exploring:<br>- web3 ecosystem development<br>- Smart contracts & token technology<br>- AI-powered applications<br>- Web3 tools and experiments<br><br>💻 Building. Learning. Innovating.<br><br>Welcome to my digital kingdom 👑<br><br>GitHub: Welcome to the Matrix ⚡
+# 👑 ANOMALYXIS — Welcome to the Matrix
 
+### Independent Developer · Open-Source Builder · Web3 & Technology Explorer
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/qYjx7pHWq5) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/DOGEKINGMIKE) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@DOGEKINGMIKE) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/DOGEKINGMIKE) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/WELCOMETTMATRIX) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@DOGEKINGMIKE) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:XAPP431@GMAIL.COM) 
+<p align="center">
+  <img src="https://img.shields.io/badge/ANOMALYXIS-WELCOME%20TO%20THE%20MATRIX-black?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/OPEN%20SOURCE-FIRST-success?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/BUILDING-THE%20FUTURE-blue?style=for-the-badge" />
+</p>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=for-the-badge&logo=solidity&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![WebGL](https://img.shields.io/badge/WebGL-990000?logo=webgl&logoColor=white&style=for-the-badge) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Remix](https://img.shields.io/badge/remix-%23000.svg?style=for-the-badge&logo=remix&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Type-graphql](https://img.shields.io/badge/-TypeGraphQL-%23C04392?style=for-the-badge) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![PocketBase](https://img.shields.io/badge/pocketbase-%23b8dbe4.svg?style=for-the-badge&logo=Pocketbase&logoColor=black) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Clip Studio Paint](https://img.shields.io/badge/ClipStudioPaint-%23CFD3D3.svg?style=for-the-badge&logo=ClipStudioPaint&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=for-the-badge&logo=testing-library&logoColor=white) ![Cypress](https://img.shields.io/badge/-cypress-%23E5E5E5?style=for-the-badge&logo=cypress&logoColor=058a5e) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white) ![PlayStation Network](https://img.shields.io/badge/PSN-%230070D1.svg?style=for-the-badge&logo=Playstation&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![Itch.io](https://img.shields.io/badge/Itch-%23FF0B34.svg?style=for-the-badge&logo=Itch.io&logoColor=white) ![TOR](https://img.shields.io/badge/tor-%237E4798.svg?style=for-the-badge&logo=tor-project&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![OpenSea](https://img.shields.io/badge/OpenSea-%232081E2.svg?style=for-the-badge&logo=opensea&logoColor=white) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=WELCOMETTMATRIX&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=WELCOMETTMATRIX&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=WELCOMETTMATRIX&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+Welcome to my GitHub.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=WELCOMETTMATRIX&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+I'm **ANOMALYXIS**, also known as **@WELCOMETTMATRIX** — an independent developer exploring the intersection of software engineering, blockchain, Web3, cybersecurity, 3D technology, digital ecosystems, and open-source innovation.
 
+I build applications, developer tools, experimental platforms, and technology projects with a focus on functionality, independence, accessibility, and continuous improvement.
+
+My goal is to make technology more accessible by sharing projects publicly and giving developers the opportunity to explore, learn from, and contribute to the code.
+
+**One builder. Multiple projects. Open possibilities.**
+
+---
+
+## 💫 About Me
+
+- 👑 **Identity:** ANOMALYXIS
+- 💻 **GitHub:** [@WELCOMETTMATRIX](https://github.com/WELCOMETTMATRIX)
+- 🐕 **Community identity:** DOGEKINGMIKE
+- 🚀 **Role:** Independent Developer & Open-Source Builder
+- 🌐 **Interests:** Blockchain, Web3, cybersecurity, software engineering, 3D environments, and digital infrastructure.
+- 🔬 **Focus:** Building independent applications, engines, platforms, and tools.
+- 🌍 **Mission:** Create technology people can explore, use, improve, and build upon.
+
+### My development principles
+
+- Build functional technology, not just concepts.
+- Prioritize security, performance, and usability.
+- Encourage open development and collaboration.
+- Reduce unnecessary dependencies where possible.
+- Build modular and extensible systems.
+- Share useful projects with the developer community.
+
+---
+
+# 🚀 Public Project Portfolio
+
+The following projects and repositories are publicly visible on my GitHub account.
+
+## ⛓️ Blockchain, Web3 & Digital Assets
+
+### [XNOVA](https://github.com/WELCOMETTMATRIX/xnovasolanax)
+
+Web3 and Solana ecosystem development.
+
+Related public repositories:
+- [XNOVA Wallet](https://github.com/WELCOMETTMATRIX/xnova-wallet-app)
+- [XNOVA Documentation](https://github.com/WELCOMETTMATRIX/XNOVA-GITBOOK)
+- [XNOVA Metaverse](https://github.com/WELCOMETTMATRIX/xnova-metaverse)
+
+Explore the [XNOVA documentation](https://dogekingmike.gitbook.io/xnova).
+
+### [VYTRON](https://github.com/WELCOMETTMATRIX/VYTRON-PUBLIC-REPO)
+
+Public repository for the VYTRON crypto technology project.
+
+### [TRON Terminal](https://github.com/WELCOMETTMATRIX/TRON-)
+
+A public project exploring cryptocurrency interfaces and TRON-related technology.
+
+### [Coin Cube](https://github.com/WELCOMETTMATRIX/CUBE-COIN-PUBLIC-REPO)
+
+A cryptocurrency visualization project exploring 3D representations of digital assets.
+
+### [DApp-X](https://github.com/WELCOMETTMATRIX/dapp-x)
+
+A public decentralized-application development project.
+
+### [XNova Burn Machine](https://github.com/WELCOMETTMATRIX/xnovaburnmachine)
+
+A public repository associated with the XNOVA ecosystem.
+
+---
+
+## 🛡️ Cybersecurity & Digital Trust
+
+### [ScamWatch X Nova](https://github.com/WELCOMETTMATRIX/ScamWatch-X-Nova-PUBLIC-REPO)
+
+A security-focused project exploring suspicious URL identification, phishing detection, and digital threat intelligence.
+
+Project website: [safetynovai.app](https://safetynovai.app)
+
+The project's areas of interest include:
+- Suspicious URL analysis.
+- Phishing and scam detection.
+- Domain and brand impersonation.
+- Threat intelligence.
+- Safer navigation across the web.
+
+---
+
+## 🧠 AI, Research & Technology
+
+### [AlphaBrainX](https://github.com/WELCOMETTMATRIX/alphabrainx)
+
+An experimental technology and AI-oriented project.
+
+### [PRIM](https://github.com/WELCOMETTMATRIX/prim)
+
+A public project in the PRIM ecosystem.
+
+Related repositories:
+- [PRIM Console](https://github.com/WELCOMETTMATRIX/prim-CONSOLE)
+- [PRIM Newsroom](https://github.com/WELCOMETTMATRIX/newsroom-prim)
+
+### [XTIME](https://github.com/WELCOMETTMATRIX/XTIME)
+
+A public technology project.
+
+### [ANOMALYXIS](https://github.com/WELCOMETTMATRIX/anomalyxis1)
+
+A public repository associated with the ANOMALYXIS identity and technology ecosystem.
+
+---
+
+## 🌌 3D, Virtual Worlds & Digital Experiences
+
+### [XNOVA Metaverse](https://github.com/WELCOMETTMATRIX/xnova-metaverse)
+
+An immersive 3D and Web3 environment project.
+
+### [MEMEXCORP](https://github.com/WELCOMETTMATRIX/MEMEXCORP)
+
+A public digital-world and creative technology project.
+
+Related repository:
+- [MEMEXCORP Comic Verse](https://github.com/WELCOMETTMATRIX/MEMEXCORP-COMIC-VERSE)
+
+### [Planet Swarm — Public Presentation](https://github.com/WELCOMETTMATRIX/Planet-Swarm-GitHub-public-presentation)
+
+A public presentation repository for the Planet Swarm project.
+
+### [The SpaceX Project](https://github.com/WELCOMETTMATRIX/thespacex)
+
+A public experimental project.
+
+---
+
+## 🧩 Other Public Projects & Resources
+
+- [VYTRON Documentation](https://github.com/WELCOMETTMATRIX/vytron-docu) — Public project documentation.
+- [MEMEXCORP](https://github.com/WELCOMETTMATRIX/MEMEXCORP) — Public project repository.
+- [PRIM Newsroom](https://github.com/WELCOMETTMATRIX/newsroom-prim) — Public newsroom repository.
+- [PRIM Console](https://github.com/WELCOMETTMATRIX/prim-CONSOLE) — Public console repository.
+- [ANOMALYXIS Profile Repository](https://github.com/WELCOMETTMATRIX/WELCOMETTMATRIX) — This GitHub profile.
+
+---
+
+# 🌍 Open-Source Philosophy
+
+Open source is central to my development approach.
+
+I believe developers should have the freedom to inspect software, understand its architecture, modify it, improve it, and build new technologies from existing foundations.
+
+My principles:
+
+| Principle | Objective |
+|---|---|
+| Open development | Make projects publicly accessible |
+| Transparency | Allow people to inspect the code |
+| Security | Prioritize responsible development |
+| Performance | Build efficient applications |
+| Modularity | Encourage reusable architecture |
+| Independence | Reduce unnecessary dependencies |
+| Collaboration | Welcome contributions and feedback |
+| Innovation | Experiment and improve continuously |
+
+**Publicly available does not automatically mean every repository has an open-source license.** Please check each repository's `LICENSE` file for its exact usage, modification, and distribution permissions.
+
+---
+
+# 💻 Technologies & Development Areas
+
+My work and experiments span:
+
+- **Blockchain:** Distributed systems, wallets, tokens, RPC, and Web3.
+- **Frontend:** Modern web applications and interactive interfaces.
+- **Backend:** Application logic, services, and infrastructure.
+- **Cybersecurity:** Threat detection, phishing analysis, and digital trust.
+- **3D Development:** Interactive environments and digital visualization.
+- **Software Engineering:** Architecture, optimization, and reusable systems.
+- **Developer Tools:** Search, discovery, automation, and project utilities.
+
+---
+
+# 🔬 What I'm Exploring
+
+- Independent blockchain infrastructure.
+- Decentralized applications and Web3 ecosystems.
+- Security and threat intelligence systems.
+- Open-source software discovery.
+- Computational engines and simulation.
+- Real-time data and interactive applications.
+- 3D rendering and immersive digital environments.
+- Software performance and optimization.
+- Developer infrastructure and reusable tools.
+
+---
+
+# 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://x.com/WELCOMETTMATRIX"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+  <a href="https://discord.gg/qYjx7pHWq5"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/DOGEKINGMIKE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://tiktok.com/@DOGEKINGMIKE"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
+  <a href="https://twitch.tv/DOGEKINGMIKE"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" /></a>
+  <a href="https://youtube.com/@DOGEKINGMIKE"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+</p>
+
+---
+
+# 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=WELCOMETTMATRIX&show_icons=true&theme=dark&hide_border=true&count_private=false" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=WELCOMETTMATRIX&theme=dark&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=WELCOMETTMATRIX&theme=dark&hide_border=true&layout=compact" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=WELCOMETTMATRIX&theme=darkhub&no-frame=true&no-bg=true&margin-w=4" />
+</p>
+
+---
+
+# 👑 Welcome to the Matrix
+
+**Explore. Build. Innovate. Open Source.**
+
+Technology has no boundaries when people have the freedom to create.
+
+Explore the repositories, learn from the code, contribute ideas, report issues, and help make open-source technology better.
+
+<p align="center">
+  <strong>🐕 ANOMALYXIS | WELCOMETTMATRIX</strong><br/>
+  <em>Building beyond the boundaries of technology. ⚡</em>
+</p>
 ---
 [![](https://komarev.com/ghpvc/?username=WELCOMETTMATRIX&icon=0&color=0)](https://visitcount.itsvg.in)
 
